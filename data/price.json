@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-18T16:44:08Z",
+  "asOf": "2026-12-18T21:02:09Z",
   "primary": {
     "source": "gold-api.com + ecb",
-    "eurPerOz": 3408.03
+    "eurPerOz": 3410.06
   },
   "check": {
     "source": "gold-api.com + ecb",
-    "eurPerOz": 3408.03,
+    "eurPerOz": 3410.06,
     "usdPerEur": 1.07,
-    "xauusdUsdPerOz": 3647.96
+    "xauusdUsdPerOz": 3650.13
   }
 }
